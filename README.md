@@ -14,7 +14,7 @@
 </details>
 
 <details>
-  <summary>Design Reference (If Applicable)</summary>
+  <summary>Design Reference</summary>
 
   [Figma Design](https://www.figma.com/design/NZQAIydtHo5QkINyGLHNcq/BIKE-New-Version?node-id=0-1&p=f&t=gEcpFrbZ8DZ9ofTH-0)
 
