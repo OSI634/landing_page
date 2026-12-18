@@ -1,50 +1,74 @@
-# Landing page
+# Landing Page
 
-<details>
-  <summary>Project Description</summary>
+A responsive landing page created based on a Figma design, with layouts adapted for desktop, tablet, and mobile devices.
 
-  This project is a responsive landing page created based on a Figma design. It adapts to different screen sizes, including desktop, tablet, and mobile devices.
+## Project Description
 
-</details>
+This project is a responsive landing page created based on a Figma design. It adapts to different screen sizes, including desktop, tablet, and mobile devices.
 
-  <summary>Live Preview</summary>
+## Live Preview
 
-  [DEMO LINK](https://osi634.github.io/landing_page/)
+You can view the deployed project here:
 
-</details>
+[DEMO LINK](https://osi634.github.io/landing_page/)
 
-<details>
-  <summary>Design Reference</summary>
+## Design Reference
 
-  [Figma Design](https://www.figma.com/design/NZQAIydtHo5QkINyGLHNcq/BIKE-New-Version?node-id=0-1&p=f&t=gEcpFrbZ8DZ9ofTH-0)
+The project was developed using the following Figma design:
 
-</details>
+[Figma Design](https://www.figma.com/design/NZQAIydtHo5QkINyGLHNcq/BIKE-New-Version?node-id=0-1&p=f&t=gEcpFrbZ8DZ9ofTH-0)
 
-<details>
-  <summary>Technologies Used</summary>
+## Technologies Used
 
-  - HTML5
-  - SCSS(Sass)
-  - CSS Grid and Flexbox
-  - BEM methodology
-  - Git and GitHub
+The project was built with the following technologies:
 
-</details>
+- **HTML5** - for structuring the page content.
+- **SCSS (Sass)** - for styling and organizing CSS code.
+- **CSS Grid** - for creating structured layouts.
+- **Flexbox** - for arranging and aligning elements.
+- **BEM methodology** - for maintaining a consistent CSS naming convention.
+- **Git** - for version control.
+- **GitHub** - for repository hosting and project deployment.
 
-<details>
-  <summary>Getting Started</summary>
+## Getting Started
 
-  ### Requirements
-  - Node.js
-  - npm
+### Requirements
 
-  ### Installation
+Make sure you have installed:
 
-  ```bash
-  git clone https://github.com/OSI634/landing_page
-  cd landing_page
-  npm install
-  npm start
-  ```
+- Node.js
+- npm
 
-</details>
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/OSI634/landing_page
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd landing_page
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm start
+   ```
+
+## Features
+
+- Responsive design for desktop, tablet, and mobile devices.
+- Layout based on a Figma design.
+- SCSS styling for better code organization.
+- CSS Grid and Flexbox for flexible layouts.
+- BEM methodology for structured and maintainable styles.
